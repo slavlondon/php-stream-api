@@ -1516,4 +1516,3 @@ interface CollectionsStaticApi {
 ### Informations
 Curently library needs PHP >= 7.4. Soon it will be redesigned to support also older versions of PHP.
 
-Author - Slawomir Hadas
